@@ -1,5 +1,6 @@
 import customtkinter
 import github
+from  
 
 # defining a window:
 app = customtkinter.CTk()
@@ -8,8 +9,7 @@ app = customtkinter.CTk()
 app.title("GitOps")
 app.geometry("800x500")
 
-button1 = customtkinter.CTkButton(app, text="idk why im created")
-button1.grid(row=0, column=0)
+
 
 
 # -- a defined loop to keep the window running --
