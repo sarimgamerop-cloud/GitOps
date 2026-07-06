@@ -15,7 +15,6 @@ class Buttons(Sidebar):
         )
         self.label.pack(pady=10, padx=20)
 
-        # <Repositories> Button with @development.png as icon
         self.repo_icon = customtkinter.CTkImage(
             Image.open("Icons/development.png"), size=(20, 20)
         )
